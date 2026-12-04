@@ -1,4 +1,4 @@
-# Graffiti WOWII 第 255、256 题：最小反例与总支配数的最优系数
+# Graffiti WOWII 第 255、256 题的 Lean 4 证书：11 点和 14 点最小反例、总支配数最优系数 1
 
 [English](README.md) · 简体中文
 

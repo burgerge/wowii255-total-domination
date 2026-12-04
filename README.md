@@ -1,4 +1,4 @@
-# Graffiti WOWII 255 and 256 — Minimum Counterexamples and Sharp Total-Domination Bounds in Lean 4
+# Graffiti WOWII 255 and 256 in Lean 4 — Minimum Counterexample Orders 11 and 14, Sharp Total-Domination Coefficient 1
 
 English · [简体中文](README.zh-CN.md)
 
